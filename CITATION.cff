@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "GlacioVision: Deep Learning Pipeline for Glacier Prediction"
+message: "If you use this repository, please cite it as below."
+type: software
+authors:
+  - family-names: "Saleem"
+    given-names: "Muhammad Sarmad"
+  - family-names: "Imran"
+    given-names: "Abubakar"
+  - family-names: "Haider"
+    given-names: "Ali"
+  - family-names: "Zafar"
+    given-names: "Zuhair"
+  - family-names: "Berns"
+    given-names: "Karsten"
+  - family-names: "Fraz"
+    given-names: "Muhammad Moazam"
+year: 2026
+version: "1.0"
+url: "https://github.com/sarmadsaleem333/GlacioVision"
