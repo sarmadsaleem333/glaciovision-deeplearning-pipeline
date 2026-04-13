@@ -95,12 +95,12 @@ Also cite the dataset:
 
 ## Contributors
 
-- Muhammad Sarmad Saleem  
-- Abubakar Imran  
-- Ali Haider  
-- Dr. Zuhair Zafar  
-- Dr. Karsten Berns  
-- Dr. Muhammad Moazam Fraz  
+- Muhammad Sarmad Saleem — https://orcid.org/0009-0002-7341-3060  
+- Abubakar Imran — https://orcid.org/0009-0004-2181-0499  
+- Ali Haider — https://orcid.org/0009-0004-2181-0499  
+- Zuhair Zafar — https://orcid.org/0000-0003-2330-4384  
+- Karsten Berns — https://orcid.org/0000-0002-9080-1404  
+- Muhammad Moazam Fraz — https://orcid.org/0000-0003-0495-463X   
 
 ---
 
